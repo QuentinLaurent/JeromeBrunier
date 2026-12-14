@@ -461,6 +461,11 @@ body {
     grid-column: span 2;
 }
 
+/* Dernière carte seule sur sa ligne : centrée */
+.testimonials-grid .testimonial-card:nth-child(7) {
+    grid-column: 3 / 5;
+}
+
 /*.testimonials-grid .testimonial-card:nth-child(4) {
     grid-column: 2 / 4;
 }
@@ -937,7 +942,8 @@ body {
 
     .testimonials-grid .testimonial-card,
     .testimonials-grid .testimonial-card:nth-child(4),
-    .testimonials-grid .testimonial-card:nth-child(5) {
+    .testimonials-grid .testimonial-card:nth-child(5),
+    .testimonials-grid .testimonial-card:nth-child(7) {
         grid-column: 1 / -1;
     }
 
